@@ -1,0 +1,52 @@
+Usage for the Issues and Pull requests tags
+
+***
+### 3rd-party
+
+***
+### beginner-friendly
+Indicates that it is an issue that someone who is new to Python or the moviepy package could solve, either by helping the user, or writing a small PR with a minor bug fix or enhancement.
+***
+### bug
+Related to reporting or fixing a bug in the moviepy package.
+***
+### compatibility
+Related to compatibility issues with a specific version of python.
+***
+### documentation
+For issues querying the documentation, or about changing it.
+***
+### duplicate
+Denotes that the issue or PR is a duplicate of another
+***
+### enhancement 
+Related to a small feature that could be added to the moviepy package
+***
+### examples
+Questions about examples in the docs or requests to change them
+***
+### help-wanted
+
+***
+### invalid
+
+***
+### LGTM
+Denotes that a PR **L**ooks **G**ood **T**o **M**e 
+***
+### question
+An issue that asks a question about usage of moviepy or how it works
+***
+### request
+An issue that requests a certain feature or enhancement
+***
+### tests
+
+***
+### upgrade
+
+***
+### won't-fix
+An issue that reports a bug or requests an enhancement, but it has been rejected
+***
+

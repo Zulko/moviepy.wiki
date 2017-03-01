@@ -17,13 +17,13 @@ Related to compatibility issues with a specific version of python.
 For issues querying the documentation, or about changing it.
 ***
 ### duplicate
-Denotes that the issue or PR is a duplicate of another
+Denotes that the issue or PR is a duplicate of another.
 ***
 ### enhancement 
-Related to a small feature that could be added to the moviepy package
+Related to a small feature that could be added to the moviepy package.
 ***
 ### examples
-Questions about examples in the docs or requests to change them
+Questions about examples in the docs or requests to change them.
 ***
 ### help-wanted
 
@@ -32,13 +32,13 @@ Questions about examples in the docs or requests to change them
 
 ***
 ### LGTM
-Denotes that a PR **L**ooks **G**ood **T**o **M**e 
+Denotes that a PR **L**ooks **G**ood **T**o **M**e.
 ***
 ### question
-An issue that asks a question about usage of moviepy or how it works
+An issue that asks a question about usage of moviepy or how it works.
 ***
 ### request
-An issue that requests a certain feature or enhancement
+An issue that requests a certain feature or enhancement.
 ***
 ### tests
 
@@ -47,6 +47,6 @@ An issue that requests a certain feature or enhancement
 
 ***
 ### won't-fix
-An issue that reports a bug or requests an enhancement, but it has been rejected
+An issue that reports a bug or requests an enhancement, but it has been rejected.
 ***
 

@@ -46,7 +46,10 @@ An issue that requests a certain feature or enhancement.
 ### upgrade
 
 ***
+### WIP
+A Pull Request that has not been finished (work-in-progress), so should not be merged.
+
+***
 ### won't-fix
 An issue that reports a bug or requests an enhancement, but it has been rejected.
 ***
-

@@ -1,6 +1,26 @@
-Usage for the Issues and Pull requests tags
+## Pull Request Tags | All PRs should have one of these
+### bug-fix
 
 ***
+### new-feature
+E.g. a new type of clip, or a new argument to a existing function
+***
+### enhancement
+An addition that does not change the API, e.g. a speed up, additional PEP 8 compliance, using less memory etc
+
+***
+### feature-change
+
+***
+### docs
+
+***
+### tests
+
+***
+
+## Other tags
+
 ### 3rd-party
 
 ***

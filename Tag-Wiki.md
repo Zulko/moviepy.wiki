@@ -11,7 +11,7 @@ An addition that does not change the API, for instance, a speed up, additional P
 ### feature-change
 A change to the API of a feature. Should not be merged without proper approval.
 ***
-### docs
+### documentation
 An addition or change to the docs.
 ***
 ### tests

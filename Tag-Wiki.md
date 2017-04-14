@@ -1,22 +1,21 @@
 ## Pull Request Tags | All PRs should have one of these
 ### bug-fix
-
+A fix for a bug.
 ***
 ### new-feature
-E.g. a new type of clip, or a new argument to a existing function
+E.g. a new type of clip, or a new argument to a existing function.
 ***
 ### enhancement
-An addition that does not change the API, e.g. a speed up, additional PEP 8 compliance, using less memory etc
-
+An addition that does not change the API, for instance, a speed up, additional PEP 8 compliance, using less memory etc.
 ***
 ### feature-change
-
+A change to the API of a feature. Should not be merged without proper approval.
 ***
 ### docs
-
+An addition or change to the docs.
 ***
 ### tests
-
+An addition or change to the tests run by the test suite.
 ***
 
 ## Other tags
@@ -28,7 +27,7 @@ An addition that does not change the API, e.g. a speed up, additional PEP 8 comp
 Indicates that it is an issue that someone who is new to Python or the moviepy package could solve, either by helping the user, or writing a small PR with a minor bug fix or enhancement.
 ***
 ### bug
-Related to reporting or fixing a bug in the moviepy package.
+Related to reporting or fixing a bug. Do not use with PRs.
 ***
 ### compatibility
 Related to compatibility issues with a specific version of python.

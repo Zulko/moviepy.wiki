@@ -9,7 +9,7 @@ E.g. a new type of clip, or a new argument to a existing function.
 An addition/change that does not change the API, for instance, a speed up, using less memory etc.
 ***
 ### refactor
-A change that does not affect the end user at all, such as cleaning up code, or making it easier to read
+A change that does not affect the end user at all, such as cleaning up code, or making it easier to read and PEP 8 compliance.
 ***
 ### feature-change
 A change to the API of a feature. Should not be merged without proper approval.

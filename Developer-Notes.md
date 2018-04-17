@@ -1,0 +1,3 @@
+## Pushing a new release
+- Generate changelog with `github_changelog_generator Zulko/moviepy --bug-labels bug-fix`
+- ...

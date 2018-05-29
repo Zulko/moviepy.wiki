@@ -1,4 +1,4 @@
-# Pull Request Tags | All PRs should have one of these
+# Pull Request Labels | All PRs should have one of these
 ### bug-fix
 A fix for a bug.
 
@@ -20,7 +20,7 @@ An addition or change to the docs.
 ### tests
 An addition or change to the tests run by the test suite.
 
-# Other tags
+# Other labels
 
 ### 3rd-party
 

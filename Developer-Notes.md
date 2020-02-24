@@ -24,4 +24,5 @@ password:MypasSwooord
 - Push commit with `git push upstream master`
 - Copy select bits of `CHANGELOG.md` into a new Releases page [more info to follow]
 - Run `python setup.py sdist upload` to upload to PyPI
-- [Build docs]
+- Run `python setup.py build_docs` to build the docs into `docs/build/html`
+- Somehow get the docs into the `gh-pages` branch on Github

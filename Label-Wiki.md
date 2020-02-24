@@ -9,7 +9,7 @@ E.g. a new type of clip, or a new argument to a existing function.
 An addition/change that does not change the API, for instance, a speed up, using less memory etc.
 
 ### refactor
-A change that does not affect the end user at all, such as cleaning up code, or making it easier to read and PEP 8 compliance.
+A change that does not affect the end user at all, such as cleaning up code making it easier to read, or PEP 8 compliance.
 
 ### feature-change
 A change to the API of a feature. Should not be merged without proper approval.
@@ -20,9 +20,19 @@ An addition or change to the docs.
 ### tests
 An addition or change to the tests run by the test suite.
 
+# Code files
+
+### Travis
+
+### Appveyor
+
+### Docker
+
 # Other labels
 
 ### 3rd-party
+
+### awaiting-response
 
 ### beginner-friendly
 Indicates that it is an issue that someone who is new to Python or the moviepy package could solve, either by helping the user, or writing a small PR with a minor bug fix or enhancement.
@@ -59,10 +69,6 @@ An issue that asks a question about usage of moviepy or how it works.
 
 ### request
 An issue that requests a certain feature or enhancement.
-
-### tests
-
-### upgrade
 
 ### WIP
 A Pull Request that has not been finished (work-in-progress), so should not be merged.

@@ -1,5 +1,7 @@
 # Moviepy's contribution guidelines
 
+See [CONTRIBUTING.md](https://github.com/Zulko/moviepy/blob/master/CONTRIBUTING.md) for instructions on how to set up the development environment locally.
+
 ## Keeping/Improving code quality
  
 - Respect PEP8 standards!

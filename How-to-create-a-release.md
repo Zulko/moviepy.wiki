@@ -23,6 +23,11 @@ password:MypasSwooord
 - Commit version and changelog changes with `git add ...` and `git commit ...`
 - Push commit with `git push upstream master`
 - Copy select bits of `CHANGELOG.md` into a new Releases page [more info to follow]
+- `git pull upstream master`
 - Run `python setup.py sdist upload` to upload to PyPI
 - Run `python setup.py build_docs` to build the docs into `docs/build/html`
-- Somehow get the docs into the `gh-pages` branch on Github
+- Copy `docs/build/html` to another folder outside of your dev folder
+- `git checkout gh-pages`
+- Paste the docs into the dev folder
+- `git add ...` and `git commit ...`
+- `git push upstream gh-pages` (with `--force`?)

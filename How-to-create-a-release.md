@@ -1,7 +1,7 @@
 ## One-time setup
 - Have a local git repository, with a remote called `upstream` set to this repo using `git add remote upstream https://github.com/Zulko/moviepy.git`
-- Install [github_changelog_generator](https://github.com/github-changelog-generator/github-changelog-generator) with `gem install github_changelog_generator`
-- [Create a GitHub token](https://github.com/github-changelog-generator/github-changelog-generator#github-token) for running the changelog generator
+- ~~Install [github_changelog_generator](https://github.com/github-changelog-generator/github-changelog-generator) with `gem install github_changelog_generator`~~
+- ~~[Create a GitHub token](https://github.com/github-changelog-generator/github-changelog-generator#github-token) for running the changelog generator~~
 - Create a `.pypirc` file in your HOME folder containing
 ```
 [distutils]

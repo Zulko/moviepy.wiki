@@ -1,6 +1,7 @@
 # Moviepy's contribution guidelines
 
 See [CONTRIBUTING.md](https://github.com/Zulko/moviepy/blob/master/CONTRIBUTING.md) for instructions on how to set up the development environment locally.
+Also look at the documentation for developers : https://zulko.github.io/moviepy/developer_guide/index.html
 
 ## Keeping/Improving code quality
  
